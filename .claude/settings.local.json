@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes 2>&1 | tail -10)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes --force 2>&1 | tail -10)",
+      "Read(//private/tmp/**)",
+      "Bash(npx create-next-app@latest nextjs-boilerplate-temp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(cd /tmp && cp -r /tmp/nextjs-boilerplate-temp/. /Users/admin/workspace/github/claude-code-nextjs-boilerplate/ --exclude=.git 2>&1 || rsync -a --exclude='.git' /tmp/nextjs-boilerplate-temp/ /Users/admin/workspace/github/claude-code-nextjs-boilerplate/)",
+      "Bash(rsync -a --exclude='.git' /tmp/nextjs-boilerplate-temp/ /Users/admin/workspace/github/claude-code-nextjs-boilerplate/)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(ls /Users/admin/workspace/github/claude-code-nextjs-boilerplate/*.ts 2>/dev/null || echo \"No .ts files in root\")",
+      "Bash(chmod +x /Users/admin/workspace/github/claude-code-nextjs-boilerplate/scripts/setup-new-project.sh && echo \"Script is executable\")",
+      "Bash(npx tsc:*)",
+      "Bash(node -e \"const ai = require\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/package.json'\\); console.log\\(ai.version\\); const exports = Object.keys\\(ai.exports || {}\\); console.log\\(exports.slice\\(0,20\\)\\)\")",
+      "Bash(node -e \"const pkg = require\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/package.json'\\); console.log\\(JSON.stringify\\(Object.keys\\(pkg.exports\\), null, 2\\)\\)\")",
+      "Bash(node -e \"const ai = require\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai'\\); console.log\\(Object.keys\\(ai\\).filter\\(k => k.includes\\('Chat'\\) || k.includes\\('chat'\\) || k.includes\\('use'\\)\\)\\)\")",
+      "Bash(node -e \"const pkg = require\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/@ai-sdk/react'\\); console.log\\(Object.keys\\(pkg\\).filter\\(k => k.includes\\('Chat'\\) || k.includes\\('chat'\\) || k.includes\\('use'\\) || k.includes\\('Use'\\)\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/@ai-sdk/react/dist/index.d.ts', 'utf8'\\); const match = types.match\\(/export.*useChat[^}]+}/\\); console.log\\(types.substring\\(types.indexOf\\('useChat'\\), types.indexOf\\('useChat'\\) + 500\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/@ai-sdk/react/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('UseChatHelpers'\\); console.log\\(types.substring\\(idx, idx + 600\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/@ai-sdk/react/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('AbstractChat'\\); const segment = types.substring\\(idx, idx + 1000\\); console.log\\(segment\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/@ai-sdk/react/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('Pick<AbstractChat'\\); console.log\\(types.substring\\(idx, idx + 400\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/@ai-sdk/react/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('UseChatOptions'\\); console.log\\(types.substring\\(idx, idx + 800\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('ChatInit'\\); console.log\\(types.substring\\(idx, idx + 1200\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('HttpChatTransport'\\); console.log\\(types.substring\\(idx, idx + 800\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('UIMessage<'\\); console.log\\(types.substring\\(idx, idx + 400\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('UIMessage<'\\) + 400; console.log\\(types.substring\\(idx, idx + 500\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('TextUIPart'\\); console.log\\(types.substring\\(idx, idx + 200\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('A text part of a message'\\); console.log\\(types.substring\\(idx, idx + 200\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); const idx = types.indexOf\\('sendMessage'\\); console.log\\(types.substring\\(idx, idx + 500\\)\\)\")",
+      "Bash(node -e \"const types = require\\('fs'\\).readFileSync\\('/Users/admin/workspace/github/claude-code-nextjs-boilerplate/node_modules/ai/dist/index.d.ts', 'utf8'\\); \nconst matches = [];\nlet idx = 0;\nwhile \\(\\(idx = types.indexOf\\('sendMessage\\(', idx\\)\\) !== -1\\) {\n  matches.push\\(types.substring\\(idx, idx + 200\\)\\);\n  idx += 1;\n}\nmatches.forEach\\(m => console.log\\(m, '\\\\n---'\\)\\)\")",
+      "Bash(cat package.json | python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('Name:', d['name']\\); print\\('Scripts:', list\\(d['scripts'].keys\\(\\)\\)\\); print\\('Key deps:', [k for k in d['dependencies'] if any\\(x in k for x in ['prisma','next-auth','openai','anthropic','ai','zod','tanstack','react-hook']\\)]\\)\")"
+    ]
+  }
+}
